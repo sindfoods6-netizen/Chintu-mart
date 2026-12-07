@@ -1,2 +1,1 @@
-# Chintu-mart
-Chintu Mart - All India Online Shopping Marketplace
+Product Search, Add to Cart 
